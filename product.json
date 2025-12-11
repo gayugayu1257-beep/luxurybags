@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Gucci Duffle Bag",
+    "price": 500,
+    "oldPrice": 610,
+    "rating": 4.5,
+    "reviews": 120,
+    "image": "2e8f2f1137511743052e9803bf7d0023 (1).jpg"
+  },
+  {
+    "id": 2,
+    "title": "Blue Leather Bag",
+    "price": 450,
+    "oldPrice": 540,
+    "rating": 4.2,
+    "reviews": 85,
+    "image": "46a96d41354774ff1caeffd0eb27bdde7dca46f7_original.jpeg"
+  },
+  {
+    "id": 3,
+    "title": "Black Leather Bag",
+    "price": 480,
+    "oldPrice": 640,
+    "rating": 4.9,
+    "reviews": 193,
+    "image": "Images/2f4f1c6d7dba173a2aea9a07207f16a661af6496_original.jpeg"
+  },
+  {
+    "id": 4,
+    "title": "Stylish Handbag",
+    "price": 270,
+    "oldPrice": 390,
+    "rating": 4.1,
+    "reviews": 81,
+    "image": "Images/81BVucoXGtL.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Pink Leather Bag",
+    "price": 510,
+    "oldPrice": 590,
+    "rating": 4.5,
+    "reviews": 110,
+    "image": "Images/51LPJ7pasVL._SY350_.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Classic Tote Bag",
+    "price": 390,
+    "oldPrice": 510,
+    "rating": 4.0,
+    "reviews": 65,
+    "image": "Images/51sRDYiqUKL._SY300_QL30_.jpg"
+  }
+]

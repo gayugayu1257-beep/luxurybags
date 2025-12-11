@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Martel:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="shop.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar-custom">
+
+    <!-- Mobile Hamburger -->
+    <i class="bi bi-list mobile-menu-btn" id="openMenu"></i>
+
+    <!-- Brand -->
+    <div class="brand">LUXE</div>
+
+    <!-- Search Box -->
+    <div class="search-box">
+        <i class="bi bi-search"></i>
+        <input type="text" placeholder="Search your bags">
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li class="active"><a href="shop.html">Shop</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="product.html">Our Product</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+    </ul>
+
+    <!-- Right Icons -->
+    <div class="nav-icons">
+        <i class="bi bi-person-circle"></i>
+        <i class="bi bi-cart3"></i>
+    </div>
+</header>
+
+
+<!-- MOBILE SLIDE MENU -->
+<div class="side-menu" id="sideMenu">
+    <i class="bi bi-x-lg close-btn" id="closeMenu"></i>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="product.html">Our Product</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+        <li><i class="bi bi-cart3"></i> Cart</li>
+    </ul>
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+<section class="offer-section">
+
+  <!-- LEFT IMAGE + OFFER -->
+  <div class="left-box">
+    <img src="Images/ChatGPT Image Dec 1, 2025, 11_27_09 PM.png" alt="Model" class="model-img">
+
+    <div class="offer-content">
+      <p class="small-text">GET UP TO</p>
+      <h1>60%</h1>
+      <p class="off-text">
+         <span class="big-o">O</span>FF
+      </p>
+      <button class="shop-btn">Shop now →</button>
+    </div>
+  </div>
+
+  <!-- RIGHT COUPON BOX -->
+  <div class="right-box">
+
+    <div class="coupon-card">
+      <p class="save-text">Additionally Save $ 250/- ON ORDERS Over $2990/-</p>
+      <div class="coupon">
+         <div class="scissors">✂</div>
+        <span>Use this code</span>
+        <h3>BAGGIT220</h3>
+      </div>
+    </div>
+
+    <div class="coupon-card">
+      <p class="save-text">Additionally Save $ 250/- ON ORDERS Over $2990/-</p>
+      <div class="coupon">
+         <div class="scissors">✂</div>
+        <span>Use this code</span>
+        <h3>BAGGIT550</h3>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<div class="sale-container">
+    <h2>Up to 60% off Sale</h2>
+    <p>Handbags 9 Products</p>
+
+    <div class="dropdown-wrapper">
+        <button id="sortBtn">Best Sellers ▼</button>
+
+        <div id="sortMenu" class="dropdown-menu">
+            <p>Latest</p>
+            <p>Price Low to High</p>
+            <p>Price High to Low</p>
+            <p>Featured</p>
+        </div>
+    </div>
+</div>
+
+<div class="main-container">
+
+    <!-- LEFT FILTER SECTION -->
+    <div class="filter-section">
+
+        <div class="filter-box">
+            <button class="filter-btn">Price ▼</button>
+            <div class="filter-menu">
+                <p>Low to High</p>
+                <p>High to Low</p>
+                <p>Under ₹1000</p>
+            </div>
+        </div>
+
+        <div class="filter-box">
+            <button class="filter-btn">Material ▼</button>
+            <div class="filter-menu">
+                <p>Leather</p>
+                <p>Cloth</p>
+                <p>Polyester</p>
+            </div>
+        </div>
+
+        <div class="filter-box">
+            <button class="filter-btn">Color ▼</button>
+            <div class="filter-menu">
+                <p>Black</p>
+                <p>Blue</p>
+                <p>Brown</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- RIGHT PRODUCT SECTION -->
+    <div class="product-grid">
+
+        <!-- PRODUCT CARD -->
+        <div class="product-card">
+            <div class="img-box">
+                <img src="Images/6c4a0a04234b71c8a6a54e0bd5cdc721.jpg" alt="">
+                <span class="heart">&#9825;</span>
+            </div>
+            <h3>Bulu Leather Bag</h3>
+
+            <div class="rating">⭐⭐⭐⭐☆ (65)</div>
+
+            <p class="price">₹960 <span>₹1500</span></p>
+
+            <button class="add-cart">Add to Cart</button>
+        </div>
+
+        <!-- Copy 14 times with different images -->
+        <div class="product-card">
+            <div class="img-box">
+                <img src="Images/51sRDYiqUKL._SY300_QL30_.jpg" alt="">
+                <span class="heart">&#9825;</span>
+            </div>
+            <h3>Bulu Leather Bag</h3>
+
+            <div class="rating">⭐⭐⭐⭐☆ (65)</div>
+
+            <p class="price">₹960 <span>₹1500</span></p>
+
+            <button class="add-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="img-box">
+                <img src="Images/61N0To1RxfL._AC_SY535_.jpg" alt="">
+                <span class="heart">&#9825;</span>
+            </div>
+            <h3>Bulu Leather Bag</h3>
+
+            <div class="rating">⭐⭐⭐⭐☆ (65)</div>
+
+            <p class="price">₹960 <span>₹1500</span></p>
+
+            <button class="add-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="img-box">
+                <img src="Images/46a96d41354774ff1caeffd0eb27bdde7dca46f7_original.jpeg" alt="">
+                <span class="heart">&#9825;</span>
+            </div>
+            <h3>Bulu Leather Bag</h3>
+
+            <div class="rating">⭐⭐⭐⭐☆ (65)</div>
+
+            <p class="price">₹960 <span>₹1500</span></p>
+
+            <button class="add-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="img-box">
+                <img src="Images/344aae005784c9481a512df39f82cab7.png" alt="">
+                <span class="heart">&#9825;</span>
+            </div>
+            <h3>Bulu Leather Bag</h3>
+
+            <div class="rating">⭐⭐⭐⭐☆ (65)</div>
+
+            <p class="price">₹960 <span>₹1500</span></p>
+
+            <button class="add-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="img-box">
+                <img src="Images/2f4f1c6d7dba173a2aea9a07207f16a661af6496_original.jpeg" alt="">
+                <span class="heart">&#9825;</span>
+            </div>
+            <h3>Bulu Leather Bag</h3>
+
+            <div class="rating">⭐⭐⭐⭐☆ (65)</div>
+
+            <p class="price">₹960 <span>₹1500</span></p>
+
+            <button class="add-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="img-box">
+                <img src="Images/71-j7IlwMfL._AC_UL600_SR600,600_.jpg" alt="">
+                <span class="heart">&#9825;</span>
+            </div>
+            <h3>Bulu Leather Bag</h3>
+
+            <div class="rating">⭐⭐⭐⭐☆ (65)</div>
+
+            <p class="price">₹960 <span>₹1500</span></p>
+
+            <button class="add-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="img-box">
+                <img src="Images/51LPJ7pasVL._SY350_.jpg" alt="">
+                <span class="heart">&#9825;</span>
+            </div>
+            <h3>Bulu Leather Bag</h3>
+
+            <div class="rating">⭐⭐⭐⭐☆ (65)</div>
+
+            <p class="price">₹960 <span>₹1500</span></p>
+
+            <button class="add-cart">Add to Cart</button>
+        </div>
+        
+    </div>
+
+</div>
+
+ <!-- ✅ FOOTER START -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- ✅ LEFT CONTENT -->
+        <div class="col-md-5">
+          <div class="footer-logo">LUXE</div>
+          <p class="footer-text">
+            Discover our curated collection of handcrafted luxury handbags,
+            where Italian craftsmanship meets contemporary design.
+          </p>
+
+          <div class="social-icons mt-3 d-flex">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <!-- ✅ LINK COLUMN 1 -->
+        <div class="col-md-2 footer-links">
+          <h6>About us</h6>
+          <a href="#">Shop</a>
+          <a href="#">Our Product</a>
+          <a href="#">Contact us</a>
+        </div>
+
+        <!-- ✅ LINK COLUMN 2 -->
+        <div class="col-md-2 footer-links">
+          <h6>Support</h6>
+          <a href="#">Knowledge base</a>
+          <a href="#">Live chat</a>
+        </div>
+
+        <!-- ✅ LINK COLUMN 3 -->
+        <div class="col-md-2 footer-links">
+          <h6>Jobs</h6>
+          <a href="#">Our team</a>
+          <a href="#">Leadership</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+
+      </div>
+
+      <!-- ✅ BOTTOM BAR -->
+      <div class="footer-bottom">
+        <div>© 2024 by Luxe. All rights reserved.</div>
+        <div>Terms & Conditions &nbsp; | &nbsp; Privacy Policy</div>
+      </div>
+    </div>
+  </footer>
+  <!-- ✅ FOOTER END -->
+
+
+
+<script src="shop.js"></script>
+</body>
+</html>

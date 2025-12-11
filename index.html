@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Martel:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar-custom">
+
+    <!-- Mobile Hamburger -->
+    <i class="bi bi-list mobile-menu-btn" id="openMenu"></i>
+
+    <!-- Brand -->
+    <div class="brand">LUXE</div>
+
+    <!-- Search Box -->
+    <div class="search-box">
+        <i class="bi bi-search"></i>
+        <input type="text" placeholder="Search your bags">
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="menu">
+        <li class="active"><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="product.html">Our Product</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+    </ul>
+
+    <!-- Right Icons -->
+    <div class="nav-icons">
+        <i class="bi bi-person-circle" id="openLogin"></i>
+        <!-- <i class="bi bi-cart3"></i> -->
+         <i class="bi bi-cart3" id="openCart"></i>
+    </div>
+</header>
+
+<!-- SIGN IN POPUP -->
+<div class="login-popup" id="loginPopup">
+  <div class="login-card">
+
+    <i class="bi bi-x-lg close-login" id="closeLogin"></i>
+
+    <h2>Sign in</h2>
+
+    <input type="text" placeholder="Full Name" class="login-input">
+    <input type="email" placeholder="Email" class="login-input">
+
+    <label class="agree">
+      <input type="checkbox" id="agreeCheck">
+      I understood the <a href="#">terms & policy</a>.
+    </label>
+
+    <button id="createBtn" class="create-btn">Create Account</button>
+
+    <div class="or-line">OR</div>
+
+    <button class="google-btn">
+      <i class="bi bi-google"></i> Sign in with Google
+    </button>
+
+    <p class="bottom-text">
+      Already have an account? <a href="#">Log in</a>
+    </p>
+
+    <p id="successMsg" class="success-msg"></p>
+
+  </div>
+</div>
+
+
+
+
+<!-- MOBILE SLIDE MENU -->
+<div class="side-menu" id="sideMenu">
+    <i class="bi bi-x-lg close-btn" id="closeMenu"></i>
+
+    <ul>
+         <li><a href="#">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="product.html">Our Product</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+    </ul>
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+<!-- ------------------- CART SIDEBAR ------------------- -->
+<div class="cart-sidebar" id="cartSidebar">
+
+  <div class="cart-header">
+    Your Shopping Cart
+    <i class="bi bi-x-lg" id="closeCart" style="cursor:pointer;"></i>
+  </div>
+
+  <!-- Example Items -->
+  <div class="cart-item">
+    <img src="Images/71-j7IlwMfL._AC_UL600_SR600,600_.jpg">
+    <div>
+      <p class="cart-item-title">Blue Leather Bag</p>
+      <p>$960.00</p>
+    </div>
+  </div>
+
+  <div class="cart-item">
+    <img src="Images/lovepik-fashion-womens-bag-with-white-background-picture_500766681.jpg">
+    <div>
+      <p class="cart-item-title">Pink Leather Bag</p>
+      <p>$1250.00</p>
+    </div>
+  </div>
+
+  <div class="cart-footer">
+    <h3>Total: $3499</h3>
+    <button class="proceed-btn" id="checkoutBtn">Proceed to Checkout</button>
+  </div>
+
+</div>
+
+
+
+<!-- ------------------- CHECKOUT POPUP ------------------- -->
+<div class="checkout-overlay" id="checkoutPopup">
+
+  <div class="checkout-box">
+    <i class="bi bi-x-lg close-checkout" id="closeCheckout"></i>
+
+    <h2 class="step-title" id="checkoutStepTitle">Shipping Details</h2>
+
+    <div id="shippingStep">
+      <input type="text" class="input-field" placeholder="First Name">
+      <input type="text" class="input-field" placeholder="Last Name">
+      <input type="email" class="input-field" placeholder="Email">
+      <input type="text" class="input-field" placeholder="Phone Number">
+      <button class="next-btn" id="toDelivery">Continue →</button>
+    </div>
+
+    <div id="deliveryStep" style="display:none;">
+      <p><input type="radio" name="del" checked> Standard Delivery (Free)</p>
+      <p><input type="radio" name="del"> Fast Delivery (+$5)</p>
+      <button class="next-btn" id="toPayment">Continue →</button>
+    </div>
+
+    <div id="paymentStep" style="display:none;">
+      <p><input type="radio" name="pay" checked> Pay on Delivery</p>
+      <p><input type="radio" name="pay"> Credit/Debit Card</p>
+      <button class="next-btn" id="payNowBtn">Pay $3499</button>
+    </div>
+
+  </div>
+
+</div>
+
+
+
+<!-- ------------------- SUCCESS POPUP ------------------- -->
+<div id="successPopup">
+  <div class="success-box">
+    <h2>✔ Payment Successful!</h2>
+    <p>Your order has been placed.</p>
+    <button class="ok-btn" id="okSuccess">OK</button>
+  </div>
+</div>
+
+<div class="banner">
+<div class="arrow left" onclick="prevSlide()">◀</div>
+<div class="left-content">
+<h1>Clean And Elegant<br>Handbags Cherishing<br>Designs!</h1>
+<p>Discover our curated collection of handcrafted luxury handbags, where Italian craftsmanship meets contemporary design.</p>
+<p class="sale-text">Sale Up to 20% Off</p>
+<a href="shop.html" class="btn-shop">Shop now <span>→</span></a>
+
+</div>
+
+
+<div class="slider">
+<img src="Images/f487f94f78c86e949e2d7d3878135322.jpg" class="slide-img active" />
+<img src="Images/9b5f118ea8e27ee5be400b23f9242a8b0ca63e24_original.jpeg" class="slide-img" />
+<img src="Images/istockphoto-1223379047-612x612.jpg" class="slide-img" />
+
+<div class="arrow right" onclick="nextSlide()">▶</div>
+</div>
+</div>
+
+<section class="feature-section">
+  <div class="feature-box">
+    <h3>Strong Material</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="feature-box">
+    <h3>Absolute Modern</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="feature-box">
+    <h3>Wind Proof Material</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+  </div>
+</section>
+
+<div class="section-title">
+    <p class="sub-title">New Collections</p>
+    <h2 class="main-title">TRENDING PRODUCTS</h2>
+</div>
+
+<div class="category-boxes">
+
+    <div class="category-item">
+        <h3>NEW ARRIVAL</h3>
+        <div class="img-box">
+            <img src="Images/61eWKUNiwRL._UY300_.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="category-item">
+        <h3>TRENDING PRODUCT</h3>
+        <div class="img-box">
+            <img src="Images/6c4a0a04234b71c8a6a54e0bd5cdc721.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="category-item">
+        <h3>BEST SELLING</h3>
+        <div class="img-box">
+            <img src="Images/lovepik-fashion-womens-bag-with-white-background-picture_500766681.jpg" alt="">
+        </div>
+    </div>
+
+</div>
+
+<div class="category-heading">
+  <h2>Shop by Categories</h2>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit,</p>
+</div>
+
+<div class="bag-gallery">
+  <div class="bag-item"><img src="Images/344aae005784c9481a512df39f82cab7.png" alt=""></div>
+  <div class="bag-item center"><img src="Images/catrgories2.jpeg" alt=""></div>
+  <div class="bag-item"><img src="Images/istockphoto-1223379047-612x612.jpg" alt=""></div>
+</div>
+
+<div class="products-section">
+  <h2>Our Available Products</h2>
+
+  <div class="products-grid">
+
+    <!-- Product 1 -->
+    <div class="product-card">
+      <div class="heart" onclick="toggleHeart(this)">♡</div>
+      <img src="Images/2e8f2f1137511743052e9803bf7d0023.jpg" alt="">
+      <h3>Gucci Duffie Bag</h3>
+      <p class="price"><span class="old">$260</span><span class="new">$199</span></p>
+      <div class="rating">⭐⭐⭐⭐☆</div>
+      <button class="add-btn" onclick="openPopup()">Add To Cart</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <div class="heart" onclick="toggleHeart(this)">♡</div>
+      <img src="Images/46a96d41354774ff1caeffd0eb27bdde7dca46f7_original.jpeg" alt="">
+      <h3>Blue Leather Bag</h3>
+      <p class="price"><span class="old">$190</span><span class="new">$129</span></p>
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+      <button class="add-btn" onclick="openPopup()">Add To Cart</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <div class="heart" onclick="toggleHeart(this)">♡</div>
+      <img src="Images/2f4f1c6d7dba173a2aea9a07207f16a661af6496_original.jpeg" alt="">
+      <h3>Black Leather Bag</h3>
+      <p class="price"><span class="old">$210</span><span class="new">$169</span></p>
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+      <button class="add-btn" onclick="openPopup()">Add To Cart</button>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+      <div class="heart" onclick="toggleHeart(this)">♡</div>
+      <img src="Images/9b5f118ea8e27ee5be400b23f9242a8b0ca63e24_original.jpeg" alt="">
+      <h3>Queen Duffie Bag</h3>
+      <p class="price"><span class="old">$180</span><span class="new">$140</span></p>
+      <div class="rating">⭐⭐⭐⭐☆</div>
+      <button class="add-btn" onclick="openPopup()">Add To Cart</button>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product-card">
+      <div class="heart" onclick="toggleHeart(this)">♡</div>
+      <img src="Images/51LPJ7pasVL._SY350_.jpg" alt="">
+      <h3>Pink Leather Bag</h3>
+      <p class="price"><span class="old">$170</span><span class="new">$120</span></p>
+      <div class="rating">⭐⭐⭐⭐☆</div>
+      <button class="add-btn" onclick="openPopup()">Add To Cart</button>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product-card">
+      <div class="heart" onclick="toggleHeart(this)">♡</div>
+      <img src="Images/51sRDYiqUKL._SY300_QL30_.jpg" alt="">
+      <h3>Cream Leather Bag</h3>
+      <p class="price"><span class="old">$200</span><span class="new">$160</span></p>
+      <div class="rating">⭐⭐⭐⭐⭐</div>
+      <button class="add-btn" onclick="openPopup()">Add To Cart</button>
+    </div>
+
+  </div>
+
+  <button class="view-all">View All</button>
+</div>
+
+
+<!-- POPUP -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <h3>Item added to cart!</h3>
+    <button onclick="closePopup()" class="close-btn">Close</button>
+  </div>
+</div>
+
+<div class="promo-section">
+  <div class="promo-content">
+    <h2 class="promo-title">
+      <span></span>
+      Best One Of Brands
+      <span></span>
+    </h2>
+
+    <p class="promo-text">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    </p>
+
+    <a href="#" class="promo-btn">Shop now →</a>
+  </div>
+</div>
+
+<section class="testimonials-section">
+    <h2 class="title">Testimonials</h2>
+
+    <div class="testimonial-container">
+
+      <!-- Card 1 -->
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="user">
+        <h3>Shruthi Meharaj</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+          Lorem Ipsum has been the industry's standard dummy text.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="user">
+        <h3>Leena Mathan</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+          Lorem Ipsum has been the industry's standard dummy text.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="user">
+        <h3>Nilam Agarwal</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+          Lorem Ipsum has been the industry's standard dummy text.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="subscribe-section">
+    <div class="subscribe-container">
+
+      <!-- LEFT IMAGE -->
+      <div class="subscribe-image">
+        <img src="Images/51nrRLw3A3L._UY1000_.jpg" alt="Bag">
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="subscribe-content">
+        <h2>
+          Get special offers,<br>
+          Subscribing to our Bags
+        </h2>
+
+        <div class="input-box">
+          <input type="email" placeholder="Enter your email">
+          <button>Subscribe</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="about-wrapper">
+
+    <!-- ✅ LEFT IMAGE AREA -->
+    <div class="image-section">
+       <img src="Images/9b5f118ea8e27ee5be400b23f9242a8b0ca63e24_original.jpeg" alt="Bag Image">
+    </div>
+
+    <!-- ✅ RIGHT CONTENT -->
+    <div class="content-section">
+      <h2>About Us</h2>
+
+      <p>
+        She started with an out-of-home business but with her resilience to achieve more; 
+        Bagzkit became an industry leader.  With a strong belief in Quality Bags for Quality People, she built this niche 
+          showcasing her designs of quirky non-leather handbags.
+      </p>
+
+      <div class="extra-text" id="extraText">
+        <p>
+          With a strong belief in Quality Bags for Quality People, she built this niche 
+          showcasing her designs of quirky non-leather handbags.
+        </p>
+
+        <p>
+          Her zeal to inspire is reflected in her book Bag It all, where she has shared 
+          her journey from the Art of Failing to Doing Business with Love.
+        </p>
+      </div>
+
+      <button class="view-btn" id="toggleBtn" onclick="toggleText()">View More</button>
+    </div>
+
+  </div>
+
+  <!-- ✅ FOOTER START -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- ✅ LEFT CONTENT -->
+        <div class="col-md-5">
+          <div class="footer-logo">LUXE</div>
+          <p class="footer-text">
+            Discover our curated collection of handcrafted luxury handbags,
+            where Italian craftsmanship meets contemporary design.
+          </p>
+
+          <div class="social-icons mt-3 d-flex">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <!-- ✅ LINK COLUMN 1 -->
+        <div class="col-md-2 footer-links">
+          <h6>About us</h6>
+          <a href="#">Shop</a>
+          <a href="#">Our Product</a>
+          <a href="#">Contact us</a>
+        </div>
+
+        <!-- ✅ LINK COLUMN 2 -->
+        <div class="col-md-2 footer-links">
+          <h6>Support</h6>
+          <a href="#">Knowledge base</a>
+          <a href="#">Live chat</a>
+        </div>
+
+        <!-- ✅ LINK COLUMN 3 -->
+        <div class="col-md-2 footer-links">
+          <h6>Jobs</h6>
+          <a href="#">Our team</a>
+          <a href="#">Leadership</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+
+      </div>
+
+      <!-- ✅ BOTTOM BAR -->
+      <div class="footer-bottom">
+        <div>© 2024 by Luxe. All rights reserved.</div>
+        <div>Terms & Conditions &nbsp; | &nbsp; Privacy Policy</div>
+      </div>
+    </div>
+  </footer>
+  <!-- ✅ FOOTER END -->
+
+  
+<script src="index.js"></script>
+
+</body>
+</html>
